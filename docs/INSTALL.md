@@ -22,23 +22,58 @@ LogLens runs entirely on your computer. It does not upload your data, and it doe
 2. Select **Code → Download ZIP**.
 3. Extract the ZIP file to a folder you can find easily.
 
-## Getting the program
+## Step 2: Open the repository root in your terminal
 
-Get LogLens from the GitHub website. Look for the green button and download a ZIP. Then extract it. Make sure you are in the right place in the terminal, because you will need that later. Once everything is done, you can install it.
+The *repository root* is the extracted folder that contains `loglens.py`, along with `README.md`, `data/` and `docs/`. You should be able to see `loglens.py` when you open this folder. Run every command in this guide from the repository root.
 
-Run this command:
+1. Open a terminal.
+2. Change to the repository root:
 
-pip install loglens
+   ```bash
+   cd path/to/extracted-folder
+   ```
 
-Then move on to the next step.
+   Replace `path/to/extracted-folder` with the location of the extracted folder on your computer.
 
-## Running a check
+## Step 3: Run LogLens on the sample file
 
-First, take a CSV file from your logging system and put it in the project directory. It needs the columns `date`, `severity`, and `details` or the tool might fail. Running it is easy:
+```bash
+python loglens.py --file data/sample_logs.csv --level ERROR
+```
 
-python loglens.py data/sample_logs.csv
+Expected output:
 
-For your own files, type `python loglens.py --file /Users/alex/Desktop/system-log.csv --level error`. This will print results when the analysis is over. You can find the example data in the project somewhere.
+```text
+Records matching ERROR: 2
+```
+
+If you see this, LogLens is working. To count every record, leave out `--level`:
+
+```bash
+python loglens.py --file data/sample_logs.csv
+```
+
+Expected output:
+
+```text
+Records matching ALL: 6
+```
+
+On some computers the Python launcher is `python3` or `py` instead of `python`. Use whichever works on yours.
+
+## Step 4: Run LogLens on your own file
+
+1. Check that your CSV has a header row with exactly these column names: `timestamp`, `level` and `message`.
+2. Check that the log levels are `INFO`, `WARN` or `ERROR`, in uppercase.
+3. Run LogLens, replacing the path with the location of your file:
+
+   ```bash
+   python loglens.py --file path/to/your-log.csv --level ERROR
+   ```
+
+   `--file` is required. `--level` is optional: if you leave it out, all records are counted. See [Command options](../README.md#command-options) in the README for details.
+
+LogLens reads your file but never changes it.
 
 ## Problems and fixes
 
