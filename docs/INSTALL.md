@@ -1,6 +1,10 @@
-# How to install LogLens and use it
+# Installing and Running LogLens
 
-These instructions are for everyone. They should work the same way on every machine, so read through them and do what they say.
+This guide walks you through downloading LogLens, running it on the included sample file, and then running it on your own log file. For a short overview of the tool, see the [README](../README.md).
+
+## Who this guide is for
+
+This guide is for undergraduate computing students and new technical interns. It assumes that you know what a CSV file is and have used a terminal, but it does not assume you have used LogLens or seen this repository before.
 
 ## Things you need
 
