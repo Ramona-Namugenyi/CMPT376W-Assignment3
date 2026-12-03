@@ -4,6 +4,15 @@ LogLens is a local, command-line Python script that counts the records in a CSV 
 
 LogLens only counts records. It does not diagnose system problems, and it does not repair or modify your files.
 
+## Contents
+
+- [What you need](#what-you-need)
+- [Quick start](#quick-start)
+- [Command options](#command-options)
+- [Input format](#input-format)
+- [Privacy and data handling](#privacy-and-data-handling)
+- [Getting help](#getting-help)
+  
 ## Requirements and things
 
 You need Python. Most computers already have it, and version 3.6 or later should be good enough. It works on Windows, Mac, and Linux. Other than that, there is not much to know.
