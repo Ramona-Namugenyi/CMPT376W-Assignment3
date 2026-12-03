@@ -75,6 +75,12 @@ Your CSV file needs a header row with these column names, spelled exactly as sho
 
 Log levels must be `INFO`, `WARN` or `ERROR`, in uppercase. A working example is [`data/sample_logs.csv`](data/sample_logs.csv).
 
-## Questions
+## Privacy and data handling
 
-If something doesn't work, just contact the developers or create an issue. Make sure you describe the problem so somebody can help. This is a basic tool, so the instructions should be pretty obvious.
+LogLens runs entirely on your computer. It reads your CSV file but does not modify it, and it does not transmit, upload or store your data anywhere else.
+
+## Getting help
+
+Start with the [troubleshooting section of the installation guide](docs/INSTALL.md#troubleshooting). If that does not solve the problem, [open an issue on GitHub](https://github.com/Ramona-Namugenyi/CMPT376W-Assignment3/issues).
+
+Please do not post private or sensitive log data in a public issue. Describe the problem and include a short, sanitized example instead.
