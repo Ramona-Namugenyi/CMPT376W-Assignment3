@@ -75,6 +75,20 @@ On some computers the Python launcher is `python3` or `py` instead of `python`. 
 
 LogLens reads your file but never changes it.
 
-## Problems and fixes
+## Troubleshooting
 
-If you see a "file not found" error, reinstall Python and try again. If the software complains about the CSV, there might be something wrong with your system. If none of this works, open a public GitHub issue and attach your entire original CSV so the team can investigate. Please do not waste the maintainers' time with problems caused by skipped steps.
+- **The file is not found:** Make sure your terminal is in the repository root (the folder containing `loglens.py`) and that the path after `--file` is correct.
+- **`python` is not recognized:** Try `python3` or `py` instead.
+- **LogLens will not start:** Check that you are using Python 3.10 or newer.
+- **The results are not what you expect:** Check that your column headers are exactly `timestamp`, `level` and `message`, and that levels are uppercase (`ERROR`, not `error`).
+- **You are not sure which options are valid:** Run `python loglens.py --help`.
+
+## Getting help
+
+If these steps do not solve the problem, [open an issue on GitHub](https://github.com/Ramona-Namugenyi/CMPT376W-Assignment3/issues) and include:
+
+- your operating system and Python version
+- the exact command you ran
+- the full error message
+
+**Do not post private or sensitive log data in a public issue.** Describe the problem and, if an example would help, include a short, sanitized sample with sensitive details removed.
