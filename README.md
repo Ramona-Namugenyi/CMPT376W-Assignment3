@@ -13,9 +13,12 @@ LogLens only counts records. It does not diagnose system problems, and it does n
 - [Privacy and data handling](#privacy-and-data-handling)
 - [Getting help](#getting-help)
   
-## Requirements and things
+## What you need
 
-You need Python. Most computers already have it, and version 3.6 or later should be good enough. It works on Windows, Mac, and Linux. Other than that, there is not much to know.
+- Python 3.10 or newer. LogLens uses only the Python standard library, so there is nothing else to install.
+- A CSV log file with the headers described in [Input format](#input-format). A sample file is included.
+
+LogLens runs on your own computer. It does not use `pip install`, and it does not need a network connection.
 
 ## Get started
 
