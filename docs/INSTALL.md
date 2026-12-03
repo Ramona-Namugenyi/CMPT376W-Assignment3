@@ -6,11 +6,21 @@ This guide walks you through downloading LogLens, running it on the included sam
 
 This guide is for undergraduate computing students and new technical interns. It assumes that you know what a CSV file is and have used a terminal, but it does not assume you have used LogLens or seen this repository before.
 
-## Things you need
+## Before you begin
 
-* Python 3.8 or newer, plus pip.
-* A network connection so LogLens can upload your files for checking.
-* A file containing logs from your computer or a work system.
+You will need:
+
+- **Python 3.10 or newer.** LogLens uses only the Python standard library, so there is nothing else to install.
+- **A terminal** where you can type commands.
+- **A CSV log file** to count. The repository includes a sample.
+
+LogLens runs entirely on your computer. It does not upload your data, and it does not need a network connection once you have downloaded it.
+
+## Step 1: Download LogLens
+
+1. Open the project's page on GitHub.
+2. Select **Code → Download ZIP**.
+3. Extract the ZIP file to a folder you can find easily.
 
 ## Getting the program
 
