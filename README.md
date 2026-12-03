@@ -67,7 +67,13 @@ python loglens.py --help
 
 ## Input format
 
-The input should be a CSV file. Log files tend to have fields describing the time and what happened, but LogLens is flexible and will work with whatever columns your monitoring system uses. A small example is included somewhere in this repository.
+Your CSV file needs a header row with these column names, spelled exactly as shown:
+
+- `timestamp`
+- `level`
+- `message`
+
+Log levels must be `INFO`, `WARN` or `ERROR`, in uppercase. A working example is [`data/sample_logs.csv`](data/sample_logs.csv).
 
 ## Questions
 
