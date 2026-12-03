@@ -20,17 +20,50 @@ LogLens only counts records. It does not diagnose system problems, and it does n
 
 LogLens runs on your own computer. It does not use `pip install`, and it does not need a network connection.
 
-## Get started
+## Quick start
 
-First, get the project files from GitHub. Then install the program using `pip install log-lens` and run it by typing `loglens`. If you can't make it work, see docs/INSTALL.md. You probably won't need those instructions.
+1. Download the project from GitHub (**Code → Download ZIP**) and extract the ZIP file.
+2. Open a terminal and go to the extracted folder that contains `loglens.py`. This folder is called the *repository root*.
+3. Run LogLens on the sample file:
 
-## Using the program
+   ```bash
+   python loglens.py --file data/sample_logs.csv --level ERROR
+   ```
 
-Run the following command after you have found the correct folder:
+   You should see:
 
-`loglens --input mylog.csv --severity error`
+   ```text
+   Records matching ERROR: 2
+   ```
 
-The software scans your log, fixes mistakes, and shows you what went wrong. You will see a number once it is finished. You can also run it on real production files without worrying about any side effects.
+On some computers the Python launcher is `python3` or `py` instead of `python`. Use whichever works on yours.
+
+For detailed setup, running LogLens on your own files, and troubleshooting, see the [installation guide](docs/INSTALL.md).
+
+## Command options
+
+Run all commands from the repository root.
+
+| Option | Required? | Description |
+|--------|-----------|-------------|
+| `--file` | Yes | Path to the CSV file to read. |
+| `--level` | No | Count only one log level: `INFO`, `WARN` or `ERROR` (uppercase). If you leave it out, all records are counted. |
+
+To count all records in the sample file, omit `--level`:
+
+```bash
+python loglens.py --file data/sample_logs.csv
+```
+
+```text
+Records matching ALL: 6
+```
+
+To list the valid options in your terminal:
+
+```bash
+python loglens.py --help
+```
 
 ## Input format
 
